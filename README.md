@@ -1,6 +1,7 @@
 <div align="center">
 
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:b8333a,100:5c2548&height=180&section=header&text=Hello%20World!&fontSize=55&fontColor=ff2a85&fontAlignY=45" width="100%" />
+  <img src="https://komarev.com/ghpvc/?username=tuattszx&label=Profile%20views&color=ff2a85&style=for-the-badge" alt="tuattszx" />
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tuattszx/tuattszx/output/pacman-contribution-graph-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tuattszx/tuattszx/output/pacman-contribution-graph.svg">
