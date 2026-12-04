@@ -1,4 +1,25 @@
 <div align="center">
+  <table align="center">
+    <tr>
+      <td align="center" valign="middle">
+        <a href="https://github.com/tuattszx">
+          <img src="https://i.pinimg.com/736x/bc/66/1c/bc661c581e48cbe0c1082426dcd95ea5.jpg" width="145" height="145" alt="Nguyễn Xuân Tuất" style="border-radius: 50%; object-fit: cover;" />
+        </a>
+      </td>
+      <td align="left" valign="middle">
+        <h1 style="border-bottom: none; margin-bottom: 2px;">Nguyễn Xuân Tuất 👋</h1>
+        <p style="font-size: 16px; margin-top: 4px; margin-bottom: 8px;">
+          🚀 <b>Software Engineer</b><br/>
+          🎓 <i>UET - VNU</i>
+        </p>
+        <p>
+          <a href="mailto:nxt2k7@gmail.com" target="_blank">
+            <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" height="26" alt="Gmail" />
+          </a>
+        </p>
+      </td>
+    </tr>
+  </table>
 
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:b8333a,100:5c2548&height=180&section=header&text=Hello%20World!&fontSize=55&fontColor=ff2a85&fontAlignY=45" width="100%" />
   <img src="https://komarev.com/ghpvc/?username=tuattszx&label=Profile%20views&color=ff2a85&style=for-the-badge" alt="tuattszx" />
@@ -14,5 +35,4 @@
 
   <br/><br/>
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=tuattszx&theme=dracula" width="100%" />
-
 </div>
