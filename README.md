@@ -3,7 +3,7 @@
     <tr>
       <td align="center" valign="middle">
         <a href="https://github.com/tuattszx">
-          <img src="https://i.pinimg.com/736x/bc/66/1c/bc661c581e48cbe0c1082426dcd95ea5.jpg" width="145" height="145" alt="Nguyễn Xuân Tuất" style="border-radius: 50%; object-fit: cover;" />
+          <img src="one-modified.png" width="145" height="145" alt="Nguyễn Xuân Tuất" style="border-radius: 50%; object-fit: cover;" />
         </a>
       </td>
       <td align="left" valign="middle">
